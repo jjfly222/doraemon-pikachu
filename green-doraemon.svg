@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="400" height="480">
+  <!-- 背景 -->
+  <rect x="0" y="0" width="400" height="480" rx="24" fill="#eaf7ee"/>
+
+  <!-- 尾巴（红色，画在身体后面） -->
+  <circle cx="308" cy="330" r="14" fill="#e5484d" stroke="#b03a3e" stroke-width="3"/>
+
+  <!-- 身体（绿色） -->
+  <ellipse cx="200" cy="345" rx="98" ry="95" fill="#3aa64c" stroke="#1f7a33" stroke-width="4"/>
+
+  <!-- 腿（绿色） -->
+  <path d="M163 420 L163 452" stroke="#3aa64c" stroke-width="44" stroke-linecap="round"/>
+  <path d="M237 420 L237 452" stroke="#3aa64c" stroke-width="44" stroke-linecap="round"/>
+  <!-- 脚（白色椭圆） -->
+  <ellipse cx="158" cy="458" rx="34" ry="18" fill="#ffffff" stroke="#333333" stroke-width="3.5"/>
+  <ellipse cx="242" cy="458" rx="34" ry="18" fill="#ffffff" stroke="#333333" stroke-width="3.5"/>
+
+  <!-- 手臂（绿色，两侧伸出） -->
+  <path d="M112 315 L68 348" stroke="#3aa64c" stroke-width="34" stroke-linecap="round"/>
+  <path d="M288 315 L332 348" stroke="#3aa64c" stroke-width="34" stroke-linecap="round"/>
+  <!-- 手（白色圆） -->
+  <circle cx="60" cy="355" r="21" fill="#ffffff" stroke="#333333" stroke-width="3.5"/>
+  <circle cx="340" cy="355" r="21" fill="#ffffff" stroke="#333333" stroke-width="3.5"/>
+
+  <!-- 肚皮（白色圆） -->
+  <circle cx="200" cy="352" r="66" fill="#ffffff" stroke="#333333" stroke-width="3.5"/>
+
+  <!-- 四次元口袋（半圆） -->
+  <path d="M152 372 A48 48 0 0 0 248 372 Z" fill="#ffffff" stroke="#333333" stroke-width="3.5"/>
+
+  <!-- 脖圈（深绿） -->
+  <path d="M108 268 Q200 296 292 268 L292 288 Q200 316 108 288 Z" fill="#1f7a33" stroke="#145223" stroke-width="3"/>
+
+  <!-- 铃铛（黄色） -->
+  <circle cx="200" cy="288" r="18" fill="#ffd23f" stroke="#c99a1e" stroke-width="3"/>
+  <path d="M184 291 L216 291" stroke="#c99a1e" stroke-width="3" fill="none"/>
+  <circle cx="200" cy="282" r="4" fill="#8a6a10"/>
+  <path d="M197 291 L197 300" stroke="#c99a1e" stroke-width="3"/>
+
+  <!-- 头（绿色大圆） -->
+  <circle cx="200" cy="150" r="112" fill="#3aa64c" stroke="#1f7a33" stroke-width="4"/>
+
+  <!-- 脸（白色） -->
+  <ellipse cx="200" cy="190" rx="94" ry="72" fill="#ffffff" stroke="#333333" stroke-width="3.5"/>
+
+  <!-- 眼睛 -->
+  <ellipse cx="172" cy="118" rx="28" ry="36" fill="#ffffff" stroke="#333333" stroke-width="3.5"/>
+  <ellipse cx="228" cy="118" rx="28" ry="36" fill="#ffffff" stroke="#333333" stroke-width="3.5"/>
+  <ellipse cx="180" cy="130" rx="10" ry="13" fill="#111111"/>
+  <ellipse cx="220" cy="130" rx="10" ry="13" fill="#111111"/>
+
+  <!-- 鼻子（红色） -->
+  <circle cx="200" cy="162" r="13" fill="#e5484d" stroke="#b03a3e" stroke-width="3"/>
+
+  <!-- 嘴巴（大笑） -->
+  <path d="M136 186 Q200 238 264 186" fill="none" stroke="#333333" stroke-width="4" stroke-linecap="round"/>
+  <path d="M200 175 L200 196" stroke="#333333" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- 胡须 -->
+  <g stroke="#333333" stroke-width="3.5" stroke-linecap="round">
+    <path d="M112 168 L162 163"/>
+    <path d="M106 190 L160 188"/>
+    <path d="M112 212 L162 206"/>
+    <path d="M288 168 L238 163"/>
+    <path d="M294 190 L240 188"/>
+    <path d="M288 212 L238 206"/>
+  </g>
+</svg>
