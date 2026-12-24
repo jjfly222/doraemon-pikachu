@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" width="480" height="600" role="img" aria-label="蓝色的皮卡丘">
+  <!-- MYWO-9 自动合并验证：本文件由 agent 分支修改，验证自动合回 main -->
   <defs>
     <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#63ADF1"/>
+      <stop offset="0" stop-color="#5AA6F0"/>
       <stop offset="1" stop-color="#3E82D0"/>
     </linearGradient>
     <radialGradient id="sky" cx="0.5" cy="0.4" r="0.8">
