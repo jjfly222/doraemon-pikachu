@@ -1,6 +1,7 @@
+<!-- 绿色哆啦A梦（MYWO-8 自动合并验证改动：背景色 #eaf7ee → #e0f4e6） -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="400" height="480">
   <!-- 背景 -->
-  <rect x="0" y="0" width="400" height="480" rx="24" fill="#eaf7ee"/>
+  <rect x="0" y="0" width="400" height="480" rx="24" fill="#e0f4e6"/>
 
   <!-- 尾巴（红色，画在身体后面） -->
   <circle cx="308" cy="330" r="14" fill="#e5484d" stroke="#b03a3e" stroke-width="3"/>
